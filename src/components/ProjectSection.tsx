@@ -13,7 +13,7 @@ export function ProjectSection({
   className = '',
 }: ProjectSectionProps) {
   return (
-    <section id={title === 'Explorations' ? 'explorations' : undefined} className={`landing-shell landing-projects ${className}`}>
+    <section id={title === 'Explorations' ? 'explorations' : undefined} className={`page-shell landing-projects ${className}`}>
       <div className="w-full border-t border-black/20 pt-6">
         <div className="mb-10 sm:mb-14 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
           <div>

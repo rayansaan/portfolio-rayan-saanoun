@@ -9,7 +9,7 @@ export function Footer() {
 
   return (
     <footer className="w-full bg-[#110F0F] text-white">
-      <div className="px-4 sm:px-6 lg:px-32 xl:px-48 py-8 sm:py-12">
+      <div className="page-shell py-8 sm:py-12">
         {/* Ligne 1 : Logo et liens sociaux */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 pb-8 border-b border-white/10">
           {/* Logo */}

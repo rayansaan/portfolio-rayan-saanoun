@@ -401,13 +401,13 @@ export function ProjectDetail() {
         <div className="h-full bg-[#110F0F]" style={{ width: `${scrollProgress}%` }} />
       </div>
 
-      <header className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-12 pt-8">
+      <header className="page-shell pt-8">
         <Link to="/#projects" className="inline-flex items-center gap-2 text-sm hover:opacity-60 transition-opacity">
           <ArrowLeft className="w-4 h-4" /> Tous les projets
         </Link>
       </header>
 
-      <main className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-12">
+      <main className="page-shell">
         <section className="pt-16 sm:pt-24 pb-10 sm:pb-16" aria-labelledby="case-title">
           <p className="text-xs tracking-normal text-muted-foreground mb-7">
             Étude de cas <span className="mx-2">/</span> {project.name}
@@ -441,7 +441,7 @@ export function ProjectDetail() {
               <ProjectNavigation nextProject={nextProject} />
             </div>
           </aside>
-          <article className="min-w-0 max-w-[840px]">
+          <article className="min-w-0">
             <div className="lg:hidden mb-10"><ProjectFacts project={project} /><ProjectNavigation nextProject={nextProject} /></div>
             {hasMarkdown && project.markdownContent ? (
               <>
@@ -454,8 +454,8 @@ export function ProjectDetail() {
       </main>
 
       {otherProjects.length > 0 && (
-        <section className="border-t border-black/15 px-4 sm:px-6 lg:px-12 py-16 sm:py-24">
-          <div className="mx-auto max-w-[1184px]">
+        <section className="border-t border-black/15 py-16 sm:py-24">
+          <div className="page-shell">
             <p className="text-sm tracking-normal text-muted-foreground mb-4">Continuer la visite</p>
             <h2 className="text-4xl sm:text-5xl font-medium tracking-tight mb-10">Autres projets</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -469,7 +469,7 @@ export function ProjectDetail() {
           </div>
         </section>
       )}
-      <footer className="border-t border-black/15 px-4 sm:px-6 lg:px-12 py-8"><div className="mx-auto max-w-[1184px]"><Link to="/#projects" className="text-base hover:opacity-70 transition-opacity">← Retour aux projets</Link></div></footer>
+      <footer className="border-t border-black/15 py-8"><div className="page-shell"><Link to="/#projects" className="text-base hover:opacity-70 transition-opacity">← Retour aux projets</Link></div></footer>
     </div>
   );
 }

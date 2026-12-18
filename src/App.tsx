@@ -38,7 +38,7 @@ function HomePage() {
   return (
     <div className="min-h-screen">
       {/* Header */}
-      <Header wide />
+      <Header />
       
       {/* Main Content */}
       <main>
