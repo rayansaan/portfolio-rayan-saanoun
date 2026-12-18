@@ -1,6 +1,5 @@
 .about-page {
-  width: 100%;
-  padding: 136px 16px 96px;
+  padding-block: 136px 96px;
 }
 
 .about-bento {
@@ -9,8 +8,6 @@
   grid-auto-flow: dense;
   grid-auto-rows: 148px;
   gap: 12px;
-  width: min(896px, 100%);
-  margin: 0 auto;
 }
 
 .about-card {
@@ -637,7 +634,7 @@
 
 @media (max-width: 720px) {
   .about-page {
-    padding: 112px 12px 72px;
+    padding-block: 112px 72px;
   }
 
   .about-bento {

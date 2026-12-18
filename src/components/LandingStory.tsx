@@ -21,7 +21,7 @@ const steps = [
 
 export function LandingIntroduction() {
   return <>
-    <section id="qui-je-suis" className="landing-shell landing-section landing-about" aria-labelledby="intro-title">
+    <section id="qui-je-suis" className="page-shell landing-section landing-about" aria-labelledby="intro-title">
       <div className="landing-about-portrait"><img src="/images/profile/portrait-rayan-portfolio.png" alt="Rayan Saanoun" loading="lazy" className="mask-gradient-portrait" /></div>
       <div>
         <h2 id="intro-title" className="landing-label">01 / Qui je suis</h2>
@@ -30,7 +30,7 @@ export function LandingIntroduction() {
         <Link to="/about" className="landing-text-link">En savoir plus sur mon parcours <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </div>
     </section>
-    <section className="landing-shell landing-section" aria-labelledby="services-title">
+    <section className="page-shell landing-section" aria-labelledby="services-title">
       <p className="landing-label">02 / Ce que je fais</p>
       <h2 id="services-title" className="landing-section-title">Trois façons de<br />donner forme aux idées.</h2>
       <div className="landing-services">{services.map(({ number, title, text, href, link }) => <article key={number}><span className="landing-label">{number}</span><h3>{title}</h3><p>{text}</p><Link className="landing-text-link" to={href}>{link} <ArrowUpRight size={16} aria-hidden="true" /></Link></article>)}</div>
@@ -40,7 +40,7 @@ export function LandingIntroduction() {
 }
 
 export function LandingProcess() {
-  return <section id="process" className="landing-shell landing-section" aria-labelledby="process-title">
+  return <section id="process" className="page-shell landing-section" aria-labelledby="process-title">
     <Reveal className="landing-process-heading"><div><p className="landing-label">04 / Ma démarche en Product Design</p><h2 id="process-title" className="landing-section-title">Une méthode pour avancer.<br />Des retours pour ajuster.</h2></div><p>Un cadre qui s’adapte au projet, aux contraintes et aux retours du terrain.</p></Reveal>
     <ol className="landing-process">{steps.map(([title, text, output], index) => <Reveal as="li" key={title} delay={index * 0.06}><span className="landing-label">0{index + 1}</span><h3>{title}</h3><div><p>{text}</p><p className="landing-process-output">{output}</p></div></Reveal>)}</ol>
   </section>;
@@ -54,7 +54,7 @@ export function LandingContact() {
 
   return <section ref={ref} id="contact" className="landing-contact" aria-labelledby="contact-title">
     <div className="landing-contact-sticky">
-      <div className="landing-shell">
+      <div className="page-shell">
         <p className="landing-label">La suite commence par une conversation</p>
         <motion.h2 id="contact-title" style={reducedMotion ? undefined : { y }}>Un produit à faire évoluer ?<br />Parlons-en.</motion.h2>
         <a className="landing-button" href="mailto:rayansaan.pro@gmail.com">Me contacter <ArrowUpRight size={18} aria-hidden="true" /></a>

@@ -126,7 +126,7 @@ export function About() {
     <div className="min-h-screen">
       <Header />
 
-      <main className="about-page">
+      <main className="about-page page-shell">
         <section className="about-bento" aria-label="À propos de Rayan Saanoun">
           <motion.article
             className="about-card about-profile-card"

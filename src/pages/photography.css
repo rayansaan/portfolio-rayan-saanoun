@@ -10,7 +10,7 @@
   position: absolute;
   z-index: 2;
   inset: 0 0 auto;
-  padding: clamp(1.5rem, 3vw, 3rem) clamp(1.25rem, 4vw, 5rem) 2.5rem;
+  padding: clamp(1.5rem, 3vw, 3rem) max(var(--page-gutter), (100% - var(--page-max)) / 2) 2.5rem;
   background: linear-gradient(to bottom, var(--bg-color) 0%, var(--bg-color) calc(100% - 2.5rem), transparent 100%);
   pointer-events: none;
 }
@@ -548,7 +548,6 @@
 .photography-missing h1 { font-size: 2rem; }
 
 @media (max-width: 760px) {
-  .photography-header { padding-inline: 1.5rem; }
   .photography-filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1.5rem; padding: 0 1.5rem 0.5rem; scrollbar-width: none; }
   .photography-filters::-webkit-scrollbar { display: none; }
   .photography-filters button { flex: 0 0 auto; }

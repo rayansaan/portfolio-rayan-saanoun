@@ -174,12 +174,29 @@ body.theme-dark ::selection {
 }
 
 /* Floating navigation */
+:root {
+  --page-max: 1200px;
+  --page-gutter: 24px;
+}
+
+@media (max-width: 640px) {
+  :root { --page-gutter: 20px; }
+}
+
+@media (min-width: 992px) {
+  :root { --page-gutter: 48px; }
+}
+
+.page-shell {
+  width: min(var(--page-max), 100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+}
+
 .site-header {
   position: fixed;
   top: 24px;
   left: 50%;
   z-index: 50;
-  width: min(896px, calc(100vw - 32px));
   transform: translateX(-50%);
   color: var(--text-color);
 }
@@ -356,7 +373,6 @@ body.theme-dark .site-logo img { filter: invert(1); }
 @media (max-width: 991px) {
   .site-header {
     top: 16px;
-    width: min(400px, calc(100vw - 32px));
   }
 
   .site-navbar {
@@ -380,7 +396,6 @@ body.theme-dark .site-logo img { filter: invert(1); }
 }
 
 @media (max-width: 380px) {
-  .site-header { width: calc(100vw - 24px); }
   .site-mobile-actions .site-cv-link { display: none; }
 }
 
@@ -414,10 +429,6 @@ html.lenis, html.lenis body {
 
 .lenis.lenis-scrolling iframe {
   pointer-events: none;
-}
-
-@media (min-width: 992px) {
-  .site-header.is-wide { width: min(1200px, calc(100vw - 96px)); }
 }
 
 /* KPI numbers scale to each card and never split their digit groups. */
